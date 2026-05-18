@@ -1,0 +1,11 @@
+{
+    "name": "ROCAB Driver",
+    "short_name": "ROCAB",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#8E90FF",
+    "description": "ROCAB driver app — fleet tasks, trips, and safety.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}

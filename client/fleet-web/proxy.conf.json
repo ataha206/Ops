@@ -1,0 +1,21 @@
+{
+  "/api": {
+    "target": "http://localhost:5095",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/job-uploads": {
+    "target": "http://localhost:5095",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/lk": {
+    "target": "http://192.168.1.8:7880",
+    "secure": false,
+    "ws": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/lk": ""
+    }
+  }
+}

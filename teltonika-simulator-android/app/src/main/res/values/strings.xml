@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Teltonika SIM</string>
+    <string name="hint_host">Host (emulator: 10.0.2.2 = your PC)</string>
+    <string name="hint_port">Teltonika TCP port</string>
+    <string name="hint_imei">IMEI (must match vehicle TelematicsImei)</string>
+    <string name="btn_start_stream">Start GPS streaming (every 10s)</string>
+    <string name="btn_stop_stream">Stop streaming</string>
+    <string name="label_interval">Sends location, speed, and course from GPS every 10 seconds. Runs as a foreground notification so it can continue in the background.</string>
+    <string name="channel_name">Telemetry</string>
+    <string name="notif_streaming_title">Teltonika GPS → server</string>
+    <string name="notif_waiting_fix">Waiting for GPS…</string>
+    <string name="notif_no_fix">No GPS fix — retrying…</string>
+    <string name="notif_stop">Stop</string>
+    <string name="log_no_fix">No GPS fix</string>
+    <string name="status_idle">Idle — not streaming</string>
+</resources>

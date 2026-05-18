@@ -1,0 +1,9 @@
+# انسخ هذا السطر إلى android/local.properties (الملف غير مرفوع لـ git):
+# Copy this line into android/local.properties (file is gitignored):
+#
+# GOOGLE_MAPS_API_KEY=your_maps_key_for_android
+#
+# في Google Cloud Console:
+# - فعّل "Maps SDK for Android"
+# - اربط الفوترة Billing
+# - إن قيّدت المفتاح: أضف package com.rocab.fleet.fleet_driver و SHA-1 لتوقيع التطبيق (debug/release)

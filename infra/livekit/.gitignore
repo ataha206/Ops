@@ -1,0 +1,3 @@
+# نسخ من livekit.yaml.example → livekit.yaml ولا ترفع الأسرار إلى git
+livekit.yaml
+.env

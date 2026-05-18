@@ -1,0 +1,24 @@
+## Build
+[Bb]in/
+[Oo]bj/
+_build_verify/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+## dotnet
+project.lock.json
+*.nuget.props
+*.nuget.targets
+
+## Local driver job uploads (API content root)
+src/FleetManagement.Api/job-uploads/
+
+## OS
+.DS_Store
+Thumbs.db

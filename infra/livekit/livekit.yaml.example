@@ -1,0 +1,16 @@
+# نسخ هذا الملف إلى livekit.yaml وعدّل المفاتيح (طول السر ≥ 32 حرفاً).
+# مرجع: https://docs.livekit.io/home/self-hosting/deployment/
+
+port: 7880
+
+rtc:
+  tcp_port: 7881
+  port_range_start: 50000
+  port_range_end: 50200
+  # على سيرفر بعناوين عامة ضع true بعد ضبط firewall/NAT و TLS
+  use_external_ip: false
+
+# مفاتيح توقيع التوكن (يشبها API Key + Secret للخادم)
+# يولّد الـ API منها JWT للعملاء (Flutter / Angular)
+keys:
+  REPLACE_ME_API_KEY: 'REPLACE_ME_SECRET_AT_LEAST_32_CHARACTERS_LONG'

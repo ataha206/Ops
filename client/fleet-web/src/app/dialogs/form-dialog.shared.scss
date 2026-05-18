@@ -1,0 +1,33 @@
+.dialog-form {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  min-width: min(480px, 88vw);
+}
+
+.dialog-form.wide {
+  max-width: 920px;
+}
+
+.dialog-form .full-row {
+  grid-column: 1 / -1;
+}
+
+.dialog-form .section-title {
+  grid-column: 1 / -1;
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+mat-dialog-content.scrollable {
+  max-height: 78vh;
+  overflow: auto;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}

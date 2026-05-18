@@ -1,0 +1,15 @@
+# TLS أمام LiveKit — profile Docker: ptt-tls
+# API: "LiveKit:SecureUrl": "wss://127.0.0.1:8443"
+#
+# قبل أول PTT من المتصفح: افتح مرة واحدة https://127.0.0.1:8443 واقبل الشهادة (Caddy tls internal).
+# إذا بقي "Failed to fetch"، تحقق: docker compose --profile ptt-tls ps
+
+:8443 {
+	tls internal
+	reverse_proxy livekit:7880 {
+		flush_interval -1
+		header_up Host {http.request.host}
+		header_up X-Forwarded-Host {http.request.host}
+		header_up X-Forwarded-Proto "https"
+	}
+}

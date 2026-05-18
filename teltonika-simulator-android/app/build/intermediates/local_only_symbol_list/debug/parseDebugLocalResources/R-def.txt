@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+id btnStart
+id btnStop
+id host
+id imei
+id log
+id port
+id status
+layout activity_main
+string app_name
+string btn_start_stream
+string btn_stop_stream
+string channel_name
+string hint_host
+string hint_imei
+string hint_port
+string label_interval
+string log_no_fix
+string notif_no_fix
+string notif_stop
+string notif_streaming_title
+string notif_waiting_fix
+string status_idle
+style Theme.TeltonikaSim

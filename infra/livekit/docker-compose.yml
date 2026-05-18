@@ -1,0 +1,46 @@
+# LiveKit مفتوح المصدر — تشغيل SFU للـ PTT (WebRTC).
+#
+# الويب (Angular) + محاكي Android في نفس الغرفة:
+#   1) افتح PowerShell وشغّل: ipconfig  → انسخ IPv4 لمحول Wi‑Fi أو Ethernet (مثال 192.168.1.8)
+#   2) في هذا المجلد أنشئ ملف `.env` (انظر `.env.example`) والسطر:
+#        LIVEKIT_NODE_IP=192.168.1.8
+#   3) docker compose up -d
+#   بدون هذا الملف يُستخدم 127.0.0.1 (غالباً الويب فقط، المحاكي يفشل ICE).
+#
+# قبل التشغيل: livekit.yaml يحوي keys متوافقة مع FleetManagement.Api.
+#
+# التشغيل:  docker compose up -d
+#
+# HTTPS للويب مع Caddy (اختياري):
+#   docker compose --profile ptt-tls up -d
+# والـ API:  "LiveKit:SecureUrl": "wss://127.0.0.1:8443"
+
+services:
+  livekit:
+    image: livekit/livekit-server:latest
+    command:
+      - --config
+      - /etc/livekit.yaml
+      - --node-ip
+      - ${LIVEKIT_NODE_IP:-127.0.0.1}
+    volumes:
+      - ./livekit.yaml:/etc/livekit.yaml:ro
+    ports:
+      - "7880:7880"
+      - "7881:7881/tcp"
+      - "7881:7881/udp"
+      - "7882:7882/udp"
+      - "50000-50200:50000-50200/udp"
+    restart: unless-stopped
+
+  lk-tls:
+    image: caddy:2-alpine
+    ports:
+      - "8443:8443"
+    volumes:
+      - ./caddy.Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - livekit
+    restart: unless-stopped
+    profiles:
+      - ptt-tls

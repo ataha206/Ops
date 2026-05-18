@@ -1,0 +1,14 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# IDE
+.idea/
+*.iml
+
+# Platform
+**/Generated.xcconfig
+**/Flutter.podspec
+**/Pods/

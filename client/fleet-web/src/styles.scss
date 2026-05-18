@@ -1,0 +1,54 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* Stacks — Material M3 themes set --mat-sys-*-font on `html` to "Roboto"; override when UI is Arabic. */
+$font-en-stack: Roboto, 'Helvetica Neue', sans-serif;
+$font-ar-stack: 'Tajawal', Roboto, 'Segoe UI', sans-serif;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: $font-en-stack;
+}
+
+html[lang='ar'],
+body[dir='rtl'] {
+  font-family: $font-ar-stack;
+}
+
+/* Re-map Material 3 typography tokens so every mat-* surface uses Tajawal in Arabic */
+html[lang='ar'] {
+  --mat-sys-body-large-font: #{$font-ar-stack};
+  --mat-sys-body-medium-font: #{$font-ar-stack};
+  --mat-sys-body-small-font: #{$font-ar-stack};
+  --mat-sys-display-large-font: #{$font-ar-stack};
+  --mat-sys-display-medium-font: #{$font-ar-stack};
+  --mat-sys-display-small-font: #{$font-ar-stack};
+  --mat-sys-headline-large-font: #{$font-ar-stack};
+  --mat-sys-headline-medium-font: #{$font-ar-stack};
+  --mat-sys-headline-small-font: #{$font-ar-stack};
+  --mat-sys-label-large-font: #{$font-ar-stack};
+  --mat-sys-label-medium-font: #{$font-ar-stack};
+  --mat-sys-label-small-font: #{$font-ar-stack};
+  --mat-sys-title-large-font: #{$font-ar-stack};
+  --mat-sys-title-medium-font: #{$font-ar-stack};
+  --mat-sys-title-small-font: #{$font-ar-stack};
+}
+
+/* Menus, dialogs, sheets attach under overlay — inherit Arabic stack */
+html[lang='ar'] .cdk-overlay-container,
+html[lang='ar'] .mat-mdc-select-panel {
+  font-family: $font-ar-stack;
+}
+
+.mat-mdc-dialog-container .mdc-dialog__surface {
+  font-family: inherit;
+}
+
+body[dir='rtl'] .mat-mdc-list-item .mdc-list-item__content {
+  /* keep Material list icon spacing sensible in RTL */
+  flex-direction: row-reverse;
+}

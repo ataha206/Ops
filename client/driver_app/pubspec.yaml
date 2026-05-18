@@ -1,0 +1,51 @@
+name: fleet_driver
+description: Driver mobile app — tasks, trips, inspections, safety (Rocaf Fleet).
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  flutter_secure_storage: ^9.2.2
+  go_router: ^14.6.2
+  intl: ^0.20.2
+  url_launcher: ^6.3.1
+  geolocator: ^13.0.2
+  google_maps_flutter: ^2.10.0
+  image_picker: ^1.1.2
+  flutter_background_service: ^5.1.0
+  flutter_local_notifications: ^18.0.1
+  shared_preferences: ^2.3.5
+  livekit_client: ^2.7.0
+  flutter_webrtc: ^1.4.0
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/rocab_logo.png
+  fonts:
+    - family: ExpoArabic
+      fonts:
+        - asset: assets/fonts/ExpoArabic-Light.ttf
+          weight: 300
+        - asset: assets/fonts/ExpoArabic-Book.ttf
+          weight: 400
+        - asset: assets/fonts/ExpoArabic-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ExpoArabic-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/ExpoArabic-Bold.otf
+          weight: 700
